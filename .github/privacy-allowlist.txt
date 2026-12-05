@@ -1,0 +1,4 @@
+# Pre-existing public privacy-policy material for the "You Wanna Sound Like Who?"
+# guitar GPT (not survey or client work documents).
+path:YouWannaSoundLikeWho-PrivacyPolicy.pdf
+email:tdarren2011@gmail.com

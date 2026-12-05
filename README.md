@@ -41,3 +41,7 @@ Although we do not engage in the transfer of personal data, we remain informed a
 8. Contact Information: Users can contact tdarren2011@gmail.com for privacy-related inquiries.
 Consent: By using You Wanna Sound Like Who? - Guitar and our services, you hereby consent to our Privacy Policy and agree to its terms. You acknowledge that you have read and understood this Privacy Policy, including how and why we use your information. Your use of our services and any dispute over privacy is subject to this Policy and our Terms of Service, including its applicable limitations on damages and the resolution of disputes.
 If you do not agree with any part of this Privacy Policy, please do not use our services.
+
+## Privacy
+
+Work documents must never be made public. Do not commit office standards, client or job files, or credentials to this public site. Every pull request runs a [work-document privacy check](.github/workflows/work-docs-privacy.yml). Run `python3 .github/scripts/check_work_docs.py` locally, or install the [pre-commit hook](.pre-commit-config.yaml).
